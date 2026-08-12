@@ -1,0 +1,11 @@
+{
+  "name": "ambient-wisdom",
+  "version": "0.1.0",
+  "description": "Ambient wisdom layer for Claude Code: situation-triggered retrieval over a curated corpus of thinking tools, with an empirical hit/miss promotion loop.",
+  "author": {
+    "name": "Dylan Pulver"
+  },
+  "repository": "https://github.com/dylanpulver/ambient-wisdom",
+  "license": "MIT",
+  "keywords": ["retrieval", "mental-models", "hooks", "prompt-engineering", "knowledge"]
+}

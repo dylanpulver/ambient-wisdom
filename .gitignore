@@ -1,0 +1,7 @@
+# per-corpus telemetry — accumulates prompt fragments; never commit
+starter-corpus/usage-log.jsonl
+starter-corpus/eval/*
+!starter-corpus/eval/.gitkeep
+
+.DS_Store
+node_modules/

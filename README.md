@@ -1,5 +1,7 @@
 # ambient-wisdom
 
+[![CI](https://github.com/dylanpulver/ambient-wisdom/actions/workflows/ci.yml/badge.svg)](https://github.com/dylanpulver/ambient-wisdom/actions/workflows/ci.yml)
+
 **An ambient wisdom layer for Claude Code** — situation-triggered retrieval over a curated corpus
 of thinking tools, with an empirical promotion loop that learns which tools actually change your
 work.

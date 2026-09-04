@@ -91,3 +91,7 @@ The corpus curates itself in the direction of what demonstrably works *for you*.
 ## License
 
 MIT
+
+---
+
+Built by [Dylan Pulver](https://dylanpulver.com), software engineer and entrepreneur in Toronto.
